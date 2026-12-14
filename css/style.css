@@ -1,0 +1,93 @@
+.content{
+    background-color: #f8fafc;
+}
+
+.contact-avatar {
+    width: 58px;
+    height: 58px;
+    background-color: #dc3545;
+    color: white;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.favorite-badge,
+.emergency-badge {
+    position: absolute;
+    width: 19px;
+    height: 19px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10px;
+    background: white;
+    box-shadow: 0 1px 4px #ccc;
+}
+
+.favorite-badge {
+    top: -7px;
+    right: -7px;
+    color: #ffc107;
+}
+
+.emergency-badge {
+    bottom: -7px;
+    right: -7px;
+    color: #dc3545;
+}
+.sidebar-contact-card {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    background-color: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    gap: 15px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.sidebar-contact-avatar {
+    width: 48px;
+    height: 48px;
+    background-color: #3b82f6;
+    color: white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.sidebar-contact-info {
+    flex: 1;
+}
+
+.sidebar-contact-info h5 {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0 0 4px;
+}
+
+.sidebar-contact-info p {
+    font-size: 13px;
+    color: #888;
+    margin: 0;
+}
+
+.sidebar-call-btn {
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background-color: #e8f8f1;
+    color: #10b981;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
